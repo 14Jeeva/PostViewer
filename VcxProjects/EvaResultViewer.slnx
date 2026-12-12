@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="EvaResultViewer/EvaResultViewer.vcxproj" Id="5bc0e633-dbe0-4d60-ae9c-b95efdd72b0e" />
+  <Project Path="Geometry/Geometry.vcxproj" Id="480790c1-9ee6-4867-b6c1-b3e9dc1a6788" />
+  <Project Path="ModelDataTree/ModelDataTree.vcxproj" Id="e5813cbc-af4c-4ecf-b337-a35e00b63767" />
+  <Project Path="ResultFileReader/ResultFileReader.vcxproj" Id="ebfac20e-5e8e-4efd-a1a2-331683eba180" />
+  <Project Path="Tools/Tools.vcxproj" Id="8717b1ce-c5bd-4db3-a4a8-0a1c1577ffca" />
+  <Project Path="ViewerPanelFiles/ViewerPanelFiles.vcxproj" Id="9fb3e96d-3ac3-4280-ada5-e29e0e03e892" />
+  <Project Path="Visualization/Visualization.vcxproj" Id="05b13ef1-4e6a-4be5-b3a2-f63eb8a5b952" />
+</Solution>

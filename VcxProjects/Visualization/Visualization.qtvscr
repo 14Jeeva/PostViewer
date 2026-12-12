@@ -1,0 +1,462 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2026-10-05 23:14:20",
+  "files": {
+    "D:\\WS\\OCT-10-EvaResultViewer\\Projects\\VcxProjects\\Visualization\\Visualization.vcxproj": {
+      "before": "7VptT9tIEO7nk+4/RBYV5AN2SAD1iuOqTSiHLrw1FKRTJLSxJ8leba/lXVO46/2O+7s3a6/XcZy0hNB3EETx7sx4PDvzzIv5z3jyxH5xE/i1a4g5ZWHb2DIbRg1Cl3k0HLeNRIw2nxkvnF9/sU9j9he4otaFEUl8cU7iMQjeNl4l1PeMGkoJ8WoiRPTcsrg7gYBwM6BuzDgbCdNlgeXBNfgsgtgK+FCyWc1Go2Wg9FrNPhQQHMQsiWo9MgS/bagbdlg4ouMkJgIV5Bkxks/brR2Grp940Da6MEzGHy5p2GrmHMhTEuWkNLZVXpSqyB/71CdixOLASYXYlr7OKHAhs8c89k8o9wZ8IBw+oZ6i+hoKZta72d1e1XYo4rNY7mOq3dluSypnW9pDZxw2vZTu5XdYEFEfCj80zQH+XlCeEJ/+nbpw+eqIhGQMselGkVGzVpF0QeH9tJi76Kvi5R76TkraLi8n1VYLqeiKwYUwIW5LgHDgsyHxCwi46KgYvMjQy9l6ZjZsq7KsIvYPuH3PYi8LaMlpW/mSolDiDhLqOf80doZbLRhtbW7DLtncHsLO5rBFmpuj3RYMn5Gd4W87zX81DKQ8SswbxsQxCYBHxAWndPi2Vd5UHIgxHnvPM0zNkUY/VUM+1UdJpJhUlcJoykeDiMWiph6sbaxtXHQUcp8SMakPjjRAd6LIVNhuRmh+np+wRLNCbg0Bz6MSi9vG+tpGCf7qH9Y2cu3r6+32+hQMrxs5rpdYcoQpY/P5bQTOyyjyqZvGzAwIptvKdG85pHfp0WFMYgrcEXECtlVdVwy5gueM+RyEc721vVOAVL6qiDsTEhNXQNxHyrchxbyIskurC21/f7OVEsSXM9wIg+vBLHc5YT6gCcYxCU4iQQMFf+p4Fm5/VcPrxLe80bu3IcFqJ3PD25/UYTGlLm+5+8b5j+Kuh8thdBmbM+ZSmty/ERDKah4xS2AVrxIm5tj0RintdHYoMfcR8MDLUPluHDnM9SeA/YBx//yQFz9VeyCWxzJvdmk8m7GmEo6ZIFmeuqayFNxQLvgGJqul5azXddbqMZf46KpdIkieQnSGvJNpVzHUTEZ4NJXuCBfUHCkSPZppsZlyj/rxDJXHWQnXZOgfETmM0EFbppsCjDuWtSXLnSQSnZy1jT7zE1kdS6zKuj+fDvlgtlIe2JZiUQXPYbhQQDoqQQmosJzAyNaiLi/VhEJ+L9XUdRSuxH3G4vS7fnzZymOzQ8O0k8k8ZXkPSEdD60ULk/f/CnewJ7skcYgpuCcHX0762cJWbnoxO34k7Xd7nQm471SBrC81wWkMUcxc4JzFhe7cuTw8bjX3rrr7r94e7F11To77J739vafoLnPp67JRnLtTqC3dCWdfJHThCDsepdLsqtasR8JxgmOMviChR7DF5sLDgUYT29bKlmZ66WVtJPFle4CjPcf6031+deVGfsLlX+3pRoUGla+sFWpXt1YTiVX8zJHaPRq+K27YT4b9W46+5KBtODY8tlUs6Sc9gBBwfJn1qYeZZeUTK7Mu3M4EoA2Le9o4L6Ij4KLQYT8kQx/6MA4gFL8DiZTY6nouryQjG70U/jRdHq4YJHmKedAweZ2ErjReGkzSMhhe6onnbulTQESMKdbFbk6WTwrmbGgmHYXZUEFfaoJFoZQF5fHPHpSPEfQAaaaUaWcR6Qslme84vajhNBZkWDyxdESoa6miSsNaLS3UzsRg19xqmo1BwK/dZqPZvNrdHtDsxdLefRkHZ6LDYliFHyfMq7BfUk++r8O6oMiSVcuU8mt1u8g6Xcpl2snTu545cEeNZRYTaOwsFHmYCuCbABuMx+K51DRwJddDrywdWlVm6dCq28WhFYp1IYLQw/e8cmB+Jnalc5ryTvgdHS3/qpwmvZx2nGn20t2nN9R9v//65QHxN689vvHq5bFu+ckr/+VG0iL7XxA9WZkaNOcv/XSCUG8f50+Y9etU538=",
+      "after": "7Vp7b9s2EN/fA/YdNKFFYmCxHDsJukZW0dppGszOo04TYDAQ0BLtaNVrIpXGW/eN9iF3FB8SpbiJ81iXNUGTWnycjse73/149N+r331nv7oMA+MCp8SPo6653myZBo7c2POjWdfM6HTthfnK+eF7+zCNf8MuNfp4irKAHqN0hinpmm8yP/BMA6RE8HROafLSsoh7jkNEmqHvpjGJp7TpxqHl4QscxAlOrZBM2DSr3Wp1TJBuGPYexeFuGmeJMUATHHRN8cJeHE39WZYiCgoSPhiGX9Vr7EVukHm4a/bxJJt9PvWjTlvOgDmaKCcfY1t6I1OF/diHAaLTOA2dXIhtqWc+Ahq4Pa6afo1y73GAEcHXqCdGfQ0FufUutzbuajsQ8SCW+5JqN7bbksrZlvLQisPmj8y9gl4cJn6ACz9sNsfw78QnGQr8P3IX1p+GKEIznDbdJDEN6y6STnz8qSzmJvqKeLmFvueatsvLybVVQmq6QnABTNC5Bgi7QTxBQQEBJz0RgyccvZz1F82WbdWaRcT+guef4tTjAc1m2pZsEiOEuN3M95w/W5uT9Q6erq9t4C20tjHBm2uTDmqvTbc6ePICbU5+3mz/pWAgnyPEvI9juo9CTBLkYkfbfNvSO8UMwBgv/kQ4pkqkUatqsVV9cUhlhUf0ZHR20WlB8FVWeESHJAdsA3DL8xmkds2VZ6uqvbHS7a6sGAfvjR93Ln1CyarWO/6dNilH/pWG6TxbHY5yccJyfT+FFBGn88ZYSbQt9ZHHDUPOYnNFLIVJnFJDiOmaz1ZPeiLDHCJ63hgPVSLpJUlT5KBmApKI9ESGuoXcygI1mG58frYqrZwvuJQuVkyZf7QpEgn1HHI8T7DzOkkC381juwLWebfYmw8E528Z+JMUpT4mDk0zbFv1djFBKngcxwHB1LlY39gswFS2isG9c5Qil+J0BCM/RD7kb5CttbKRubsWNuK2v73ZtET27xluCiBwb5Y7PY8DDCaYpSg8SKgfCpgW27Ow+6saXiXo5Y3en0cIWBl3w/k36rCQ+pe33G3j/P/irnvLYbSOzfXJKis0IKmcefxUQSSkl9LTgjxUmQLpSPCnSh4Qp4kjCtBI4VAD+aIkHLKbhvPXpAbO0O73DVUUfYh3lAHjIeTLNfDAEm/gCdxgVKhrqu3ej+nbOIvgyPgGwwELizTfNXsZoXGY04ltRaW1zbqekiwmLkeUuxajLQK7h5gQIN8G900UuaDmO38GrPQYX9KSyi8NN84Cz4hiagQxpHpsFDzoJ/Y5d/ZtA/7Lz8ghmueD80MuTE4ZLQrmTeWiFl91mfxoVHfnkuKInciV0zrAkfMAzMctnDgCIoA984ajIe/lbGB0juEsr9l6ucCQJq2HOfCblHFeoIZVFlciYc0Mhl0R+1hx0KXlMEAQsT+APQsAvvuIIkmr5FYAKaorrZyV8ViplvDqG23DXQwrYykvPKwob61rubRJtA3+Fk1bgsEnj6Ua4tyHx+bo/00bVlpRMy2L0yFihVAJOhUCsTwf0Sx9kDF0hcP4KA4ydqRnWMsrT4E/IeMqxRnblpgiEuFetFBAnsFAAiyMZTaWyxvsUVRH2WedP4FwIe4BD5yPevmsjAgFDD/Kyy/cU5b3gEp2UIRJhB+ktVOURsB3B6zo7uR/O1BGKjfy7Yeho/6gd47dj+LQqx7VgMMUJ2nsAmGK00J34pzu7Xfa22f9nTcfdrfPegf7o4PBzvZzcJcrxzdYAeLKnkJt5k5Qd2d0bAhVDKFStVVpNkDRLAMWN6Io8hCU9wj1oJjahpJZrUtNeu3x2hcK2JEfrhUc61f35dmZmwQZYb/G89XaGFC+1laoXe+6s8ghXLP4EHjc7Ly2nJeZhE0W9/OFwuFeVqQlKA/86GOh8yibjOYE3NEB8xKog9hW0aSMtYsjDLcvvHy1xzeHGU1osbBbKlF6pw3lbn+KCS102InQJMAjPAtxRN9hlAix9XYpT5PBK8eFS5bZ8R3jbAEPq9p0uUh7m0UuM14ej8wyEKFixVd2qV0AUE19OBK4cpgsIF7RoSapQOa1RvWoBiyKRh7X+09xbS8OMm7Txf3SX6sOY5cCgmHvUxAW97sLyi9avq/ac7kAVDGwbEg84iQnrufk7Qy7fJCo7b2F+8oaRcxp3rY+ZluRwIJeAsnMGeYRHW8119vN1jgkF2671W6fbW2MfX4bf+uJcPbuQYHoLvPhWu4u0099j33JAQhNkd7rxtSIQb27yHV9n7BkJ3mJKvIQR9SIFw9QiF0ocm/UZTGEPSKIAxQoTCNuN8oOv7T3gmNr+16Xqe17vbvY90KxPk5w5MH3a1gMHtEt5t9N9ib4DL4qPwq/yx/Lvleerr293CHeC/y3IHuPknjdI+pL0vQfp11PhMt4Ilz6aUiyyBufepa7paP8yxyqMFWvMpdq4cWlh1ZJXnBBV/qiiLyZ49K14phKguIeqH51ob5j4/wD"
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2026-10-05 23:14:20</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Converting custom build steps to Qt/MSBuild items]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightCoral"><![CDATA[<AdditionalIncludeDirectories>$]]></Span><Span><![CDATA[(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtCore;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtGui;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightGreen"><![CDATA[<AdditionalIncludeDirectories>GeneratedFiles\$(ConfigurationName);GeneratedFiles;$]]></Span><Span><![CDATA[(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtCore;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtGui;$(ProjectDir)..\..\..\libs\Qt\6.12.0\msvc2022_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[D:\WS\OCT-10-EvaResultViewer\Projects\VcxProjects\Visualization\Visualization.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--qksCJ0zgS6GjS2cG2vy8eVAr6PA6JL9gUth9fBsA8m4=-->
